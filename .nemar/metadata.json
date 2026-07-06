@@ -1,0 +1,40 @@
+{
+  "version": "2.0",
+  "dataset_id": "on007816",
+  "source": "openneuro",
+  "source_id": "ds007816",
+  "title": "Visual Semantic Encoding and Identification of Naturalistic Movies via High-Density Diffuse Optical Tomography",
+  "authors": {
+    "Wiete Fehner": {},
+    "Morgan Fogarty": {},
+    "Jerry Tang": {},
+    "Dana Wilhelm": {},
+    "Aahana Bajracharya": {},
+    "Zachary E. Markow": {},
+    "Amelia M. Hines": {},
+    "Jason W. Trobaugh": {},
+    "Alexander G. Huth": {},
+    "Joseph P. Culver": {}
+  },
+  "license": "CC0",
+  "dataset_type": "raw",
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds007816.v1.0.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "",
+  "recording_modality": [
+    "anat",
+    "func",
+    "nirs"
+  ],
+  "datatypes": [
+    "anat",
+    "func",
+    "nirs"
+  ]
+}

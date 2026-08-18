@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Visual Semantic Encoding and Identification of Naturalistic Movies via High-Density Diffuse Optical Tomography",
-  "description": "This dataset comprises high-density diffuse optical tomography (HD-DOT) and functional MRI (fMRI) data from six healthy adults who passively viewed silent naturalistic movie clips across four imaging sessions. The stimuli, drawn from prior visual semantic studies, include both unique training movies and repeated test clips with associated semantic annotations. The dataset supports research into visual semantic encoding and identification using combined optical and fMRI neuroimaging modalities.",
-  "methods_description": "Participants underwent three HD-DOT imaging sessions and one separate fMRI session while passively viewing silent natural movie clips. Training movies consisted of 12 unique 10-minute runs, while test movies comprised nine unique 1-minute clips repeated multiple times across sessions. Localizer tasks (auditory word list and visual checkerboard) were also included. Data were preprocessed into BIDS format, with derivatives including reconstructed HD-DOT images, FreeSurfer segmentations, and semantic annotation matrices.",
+  "description": "This dataset comprises high-density diffuse optical tomography (HD-DOT) and functional MRI (fMRI) data from six healthy adults who passively viewed silent naturalistic movie clips across four imaging sessions. The stimuli, drawn from Nishimoto et al. (2011), were paired with semantic category labels from Huth et al. (2012), enabling investigation of visual semantic encoding. The dataset supports multimodal comparison of DOT and fMRI responses to shared naturalistic movie stimuli, including localizer tasks for auditory and visual processing.",
+  "methods_description": "Six participants underwent three HD-DOT imaging sessions and one fMRI session while passively viewing silent natural movie clips (120 min unique training content, 90 min repeated test content). Localizer tasks included an auditory word list task and a visual checkerboard task. Data were organized in BIDS format, including raw HD-DOT and fMRI data, defaced T1w anatomical scans, and derivatives such as FreeSurfer segmentations, reconstructed HD-DOT images, A-matrices, and semantic annotation matrices.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -26,20 +26,18 @@
       "term": "functional MRI"
     },
     {
-      "term": "naturalistic movie viewing"
+      "term": "naturalistic movies"
     },
     {
       "term": "semantic encoding"
     },
     {
+      "term": "neuroimaging"
+    },
+    {
       "term": "Visual Perception",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
-    },
-    {
-      "term": "Neuroimaging",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D059906"
     }
   ],
   "related_identifiers": [

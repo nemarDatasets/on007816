@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Visual Semantic Encoding and Identification of Naturalistic Movies via High-Density Diffuse Optical Tomography",
-  "description": "This dataset comprises high-density diffuse optical tomography (HD-DOT) and functional MRI (fMRI) data from six healthy adults who passively viewed silent naturalistic movie clips across four imaging sessions. The stimuli, drawn from Nishimoto et al. (2011), were paired with semantic category labels from Huth et al. (2012), enabling investigation of visual semantic encoding. The dataset supports multimodal comparison of DOT and fMRI responses to shared naturalistic movie stimuli, including localizer tasks for auditory and visual processing.",
-  "methods_description": "Six participants underwent three HD-DOT imaging sessions and one fMRI session while passively viewing silent natural movie clips (120 min unique training content, 90 min repeated test content). Localizer tasks included an auditory word list task and a visual checkerboard task. Data were organized in BIDS format, including raw HD-DOT and fMRI data, defaced T1w anatomical scans, and derivatives such as FreeSurfer segmentations, reconstructed HD-DOT images, A-matrices, and semantic annotation matrices.",
+  "description": "This dataset provides high-density diffuse optical tomography (HD-DOT) and fMRI recordings from six healthy adults who passively viewed silent naturalistic movie clips. It includes 120 minutes of training content and 90 minutes of repeated test content, with semantic annotations for the stimuli. Localizer tasks (auditory word list and visual checkerboard) are included, along with derivative reconstructed DOT images, preprocessed fMRI, FreeSurfer segmentations and stimulus files. It supports work on semantic encoding and identification of visual movie content from optical brain imaging.",
+  "methods_description": "HD-DOT data were collected across three imaging sessions and fMRI in a separate fourth session while participants viewed natural movie clips (12 unique 10-minute training runs; nine 1-minute test clips each repeated 10 times). Block-design localizer runs (auditory word list and left/right visual checkerboard) were included in each session. Movie stimuli were drawn from Nishimoto et al. (2011), with semantic labels following Huth et al. (2012).",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -23,7 +23,10 @@
       "term": "diffuse optical tomography"
     },
     {
-      "term": "functional MRI"
+      "term": "HD-DOT"
+    },
+    {
+      "term": "fMRI"
     },
     {
       "term": "naturalistic movies"
@@ -32,12 +35,12 @@
       "term": "semantic encoding"
     },
     {
-      "term": "neuroimaging"
+      "term": "visual cortex"
     },
     {
-      "term": "Visual Perception",
+      "term": "Magnetic Resonance Imaging",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
     }
   ],
   "related_identifiers": [
@@ -84,7 +87,7 @@
     "func"
   ],
   "sizes": [
-    "142.3 GB (436 files)"
+    "499 GB (437 files)"
   ],
   "formats": [
     ".dot",

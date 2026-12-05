@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "dataset_id": "on007816",
-  "source": "openneuro",
-  "source_id": "ds007816",
+  "pipeline_stage": "validated",
   "title": "Visual Semantic Encoding and Identification of Naturalistic Movies via High-Density Diffuse Optical Tomography",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Wiete Fehner": {},
     "Morgan Fogarty": {},
@@ -16,25 +16,77 @@
     "Alexander G. Huth": {},
     "Joseph P. Culver": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds007816.v1.1.1",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on007816",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on007816",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.neuron.2012.10.014",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1016/j.cub.2011.08.031",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "",
-  "recording_modality": [
+  "modalities": [
+    "nirs",
     "anat",
-    "func",
-    "nirs"
+    "func"
   ],
-  "datatypes": [
-    "anat",
-    "func",
-    "nirs"
-  ]
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "499 GB (437 files)"
+  ],
+  "formats": [
+    ".dot",
+    ".gz",
+    ".h5",
+    ".json",
+    ".log",
+    ".mat",
+    ".md",
+    ".nii",
+    ".snirf",
+    ".tsv",
+    ".txt",
+    ".yml"
+  ],
+  "description": "This dataset contains high-density diffuse optical tomography (HD-DOT) and functional MRI recordings from six healthy adults who passively viewed silent natural movie clips. It includes 120 minutes of unique training movies and 90 minutes of repeated test movies, plus auditory and visual localizer tasks. Derivatives include reconstructed HD-DOT images, preprocessed fMRI, FreeSurfer segmentations, semantic labels, and the movie stimuli. The data support studies of visual semantic encoding and identification of naturalistic movies with optical neuroimaging.",
+  "methods_description": "HD-DOT data were collected across three imaging sessions and fMRI data in a separate fourth session. Participants viewed training movies (12 unique 10-minute runs) and test movies (nine 1-minute clips, each repeated 10 times across sessions). Block-design localizers were an auditory word list task and a visual checkerboard task. Movie stimuli were drawn from Nishimoto et al. (2011), and semantic labels followed Huth et al. (2012).",
+  "keywords": [
+    {
+      "term": "diffuse optical tomography"
+    },
+    {
+      "term": "HD-DOT"
+    },
+    {
+      "term": "fMRI"
+    },
+    {
+      "term": "naturalistic movies"
+    },
+    {
+      "term": "semantic encoding"
+    },
+    {
+      "term": "visual perception"
+    }
+  ],
+  "source_hash": "57e9981fba263d396bddeeecfd041b833ddd8efe9db68a3f342030ec20c900b8"
 }

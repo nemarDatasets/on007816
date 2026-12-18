@@ -1,7 +1,4 @@
 {
-  "Name": "Visual Semantic Encoding and Identification of Naturalistic Movies via High-Density Diffuse Optical Tomography",
-  "BIDSVersion": "",
-  "License": "CC0",
   "Authors": [
     "Wiete Fehner",
     "Morgan Fogarty",
@@ -14,11 +11,16 @@
     "Alexander G. Huth",
     "Joseph P. Culver"
   ],
+  "BIDSVersion": "",
   "DatasetDOI": "10.82901/nemar.on007816",
+  "License": "CC0",
+  "Name": "Visual Semantic Encoding and Identification of Naturalistic Movies via High-Density Diffuse Optical Tomography",
   "SourceDatasets": [
     {
-      "DOI": "doi:10.18112/openneuro.ds007816.v1.0.1"
+      "DOI": "doi:10.18112/openneuro.ds007816.v1.1.1",
+      "URL": "https://openneuro.org/datasets/ds007816/versions/1.1.1",
+      "Version": "1.1.1"
     }
   ],
-  "Version": "1.0.0"
+  "Version": "2.0.0"
 }

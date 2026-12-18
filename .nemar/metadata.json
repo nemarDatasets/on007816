@@ -2,19 +2,31 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Visual Semantic Encoding and Identification of Naturalistic Movies via High-Density Diffuse Optical Tomography",
-  "description": "This dataset contains high-density diffuse optical tomography (HD-DOT) and fMRI recordings from six healthy adults who passively viewed silent naturalistic movie clips. It includes 120 minutes of training movie data and 90 minutes of repeated test data, plus localizer tasks. Derivatives include reconstructed HD-DOT images, preprocessed fMRI, FreeSurfer segmentations, stimuli, and binary semantic labels, supporting encoding and identification models of visual semantic representation.",
-  "methods_description": "DOT data were collected across three sessions and fMRI in a separate fourth session. Participants viewed 12 unique 10-minute training movie runs and nine 1-minute test clips, each repeated 10 times. Auditory word list and visual checkerboard block-design localizers were also run. Movie stimuli came from Nishimoto et al. (2011), and semantic labels followed Huth et al. (2012).",
+  "description": "This dataset contains high-density diffuse optical tomography (HD-DOT) and fMRI recordings from six healthy adults who passively viewed silent naturalistic movie clips. It includes 120 minutes of training movie content and 90 minutes of repeated test content, plus auditory and visual localizer tasks. Derivatives include reconstructed HbO/HbR images, preprocessed fMRI, semantic labels, and stimuli, supporting visual semantic encoding and identification analyses.",
+  "methods_description": "Data were acquired with a custom-built whole-head very high-density continuous-wave DOT system with 255 sources (685 and 830 nm) and 252 avalanche photodiode detectors, with a first-nearest-neighbor separation of about 9.75 mm. Participants completed three DOT sessions and a separate fMRI session while viewing movie clips from Nishimoto et al. (2011), along with block-design auditory word list and visual checkerboard localizers.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
-    "Wiete Fehner": {},
-    "Morgan Fogarty": {},
-    "Jerry Tang": {},
+    "Wiete Fehner": {
+      "orcid": "0009-0007-8237-8515"
+    },
+    "Morgan Fogarty": {
+      "orcid": "0000-0003-1334-1923"
+    },
+    "Jerry Tang": {
+      "orcid": "0009-0005-7872-3529"
+    },
     "Dana Wilhelm": {},
-    "Aahana Bajracharya": {},
-    "Zachary E. Markow": {},
+    "Aahana Bajracharya": {
+      "orcid": "0000-0002-7361-6020"
+    },
+    "Zachary E. Markow": {
+      "orcid": "0000-0002-2587-6821"
+    },
     "Amelia M. Hines": {},
-    "Jason W. Trobaugh": {},
+    "Jason W. Trobaugh": {
+      "orcid": "0009-0008-5183-3359"
+    },
     "Alexander G. Huth": {},
     "Joseph P. Culver": {}
   },
@@ -26,24 +38,21 @@
       "term": "HD-DOT"
     },
     {
-      "term": "fMRI"
+      "term": "functional MRI"
     },
     {
       "term": "naturalistic movies"
     },
     {
-      "term": "semantic encoding"
+      "term": "visual semantic encoding"
     },
     {
-      "term": "visual cortex"
+      "term": "Magnetic Resonance Imaging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
     }
   ],
   "related_identifiers": [
-    {
-      "identifier": "10.18112/openneuro.ds007816.v1.1.1",
-      "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
-    },
     {
       "identifier": "https://github.com/nemarDatasets/on007816",
       "identifier_type": "URL",
@@ -65,9 +74,24 @@
       "relation_type": "References"
     },
     {
-      "identifier": "10.18112/openneuro.ds007816.v1.0.1",
+      "identifier": "10.18112/openneuro.ds007816.v1.1.1",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s42003-026-10854-0",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.12751/g-node.qf5ttf",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1162/imag.a.54",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_specific": "fNIRS Dataset",
@@ -93,5 +117,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "675c7116d293e01cb2fd33d27bb03c677f338b492a4b6e89dfeed1b57f6c6cda"
+  "source_hash": "82c3b5a0efc6b620a42b8edac88c5bb85206442448ec71199aff80e9ef5051c4"
 }

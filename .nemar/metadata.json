@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Visual Semantic Encoding and Identification of Naturalistic Movies via High-Density Diffuse Optical Tomography",
-  "description": "This dataset contains high-density diffuse optical tomography (HD-DOT) and fMRI recordings from six healthy adults who passively viewed silent naturalistic movie clips. It includes 120 minutes of training movie content and 90 minutes of repeated test content, plus auditory and visual localizer tasks. Derivatives include reconstructed HbO/HbR images, preprocessed fMRI, semantic labels, and stimuli, supporting visual semantic encoding and identification analyses.",
-  "methods_description": "Data were acquired with a custom-built whole-head very high-density continuous-wave DOT system with 255 sources (685 and 830 nm) and 252 avalanche photodiode detectors, with a first-nearest-neighbor separation of about 9.75 mm. Participants completed three DOT sessions and a separate fMRI session while viewing movie clips from Nishimoto et al. (2011), along with block-design auditory word list and visual checkerboard localizers.",
+  "description": "This dataset contains high-density diffuse optical tomography (HD-DOT) and fMRI recordings from six healthy adults who passively viewed silent natural movie clips. It includes 120 minutes of training movies and 90 minutes of repeated test movies, along with auditory and visual localizer tasks. Derivatives include reconstructed HD-DOT images, preprocessed fMRI, and binary semantic labels for studying visual semantic encoding and movie identification.",
+  "methods_description": "Data were acquired with a custom whole-head very high-density continuous-wave DOT system at Washington University in St. Louis, with 255 sources (685 and 830 nm) and 252 avalanche photodiode detectors, and a first-nearest-neighbor separation of about 9.75 mm. DOT data were collected across three sessions and fMRI in a separate fourth session. Participants viewed natural movie clips from Nishimoto et al. (2011), with semantic labels from Huth et al. (2012). Localizer tasks used block designs with auditory word lists and visual checkerboards.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -38,18 +38,16 @@
       "term": "HD-DOT"
     },
     {
-      "term": "functional MRI"
+      "term": "fMRI"
     },
     {
       "term": "naturalistic movies"
     },
     {
-      "term": "visual semantic encoding"
+      "term": "semantic encoding"
     },
     {
-      "term": "Magnetic Resonance Imaging",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
+      "term": "visual cortex"
     }
   ],
   "related_identifiers": [
